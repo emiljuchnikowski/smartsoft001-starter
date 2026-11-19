@@ -38,7 +38,7 @@ export class LoginService {
 
       this.authService.setToken(token);
     } catch (error) {
-      throw new Error(this.getErrorMessage(error));
+      throw new Error(this.getErrorMessage(error), { cause: error });
     }
   }
 
